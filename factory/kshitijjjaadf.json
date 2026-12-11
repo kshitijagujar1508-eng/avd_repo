@@ -1,0 +1,16 @@
+{
+	"name": "kshitijjjaadf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "1f5ab7be-6ca9-4cc7-9682-89d05c75343c",
+		"tenantId": "77bf9fd1-e64a-4403-b5fa-3e4f294ad4c5"
+	}
+}
